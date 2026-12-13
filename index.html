@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101014">
+<title>Genius AI — L'intelligence à portée de tous</title>
+<style>
+:root{--bg:#0c0c10;--panel:#17171e;--panel2:#20202a;--line:#30303b;--orange:#ff8a00;--text:#f7f7fb;--muted:#a5a5b3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer}.shell{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+aside{padding:24px 16px;border-right:1px solid var(--line);background:#111116;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;margin:4px 8px 34px}.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#ffb347,#ff7200);display:grid;place-items:center;color:#17100a;font-weight:900}
+.nav{display:grid;gap:7px}.nav button{border:0;text-align:left;color:var(--muted);background:transparent;padding:12px;border-radius:10px}.nav button.active,.nav button:hover{background:#29232a;color:#fff}.nav button span{display:inline-block;width:28px}
+.side-note{position:absolute;bottom:22px;left:18px;right:18px;color:var(--muted);font-size:12px}
+main{padding:30px;max-width:1200px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:30px}.pill{border:1px solid #65411e;color:#ffb45c;border-radius:99px;padding:6px 11px;font-size:12px}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0 0 8px}h2{font-size:20px;margin:0 0 6px}.muted{color:var(--muted)}.hero{background:radial-gradient(circle at 85% 15%,#5a2b0c 0,transparent 35%),linear-gradient(135deg,#1c1a20,#14141a);border:1px solid var(--line);padding:28px;border-radius:20px;margin-bottom:25px}.hero p{max-width:600px;color:#c2c2cd;margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tool{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:16px;min-height:155px;cursor:pointer;transition:.15s}.tool:hover{border-color:var(--orange);transform:translateY(-2px)}.ico{font-size:24px;margin-bottom:12px}.tool h3{margin:0 0 5px;font-size:16px}.tool p{margin:0;color:var(--muted);font-size:13px}
+.section{display:none}.section.active{display:block}.panel{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:16px;margin-top:18px}
+textarea,input{width:100%;background:#101016;border:1px solid var(--line);border-radius:11px;color:#fff;padding:13px;outline:none}textarea:focus,input:focus{border-color:var(--orange)}textarea{min-height:115px;resize:vertical}
+.btn{border:0;background:var(--orange);color:#1a1005;font-weight:750;padding:11px 17px;border-radius:10px;margin-top:12px}.btn.secondary{background:#2a2a34;color:#fff;border:1px solid var(--line)}.row{display:flex;gap:10px;flex-wrap:wrap}.result{white-space:pre-wrap;background:#101016;border:1px dashed #4b4b59;padding:14px;border-radius:11px;margin-top:14px;min-height:48px}
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.price{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.price strong{font-size:28px;color:#ffad4a}
+footer{margin:35px 0 10px;color:#777783;font-size:12px;text-align:center}
+@media(max-width:800px){.shell{display:block}aside{height:auto;position:relative;padding:12px;border-right:0;border-bottom:1px solid var(--line)}.brand{margin:2px 5px 10px}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:9px}.side-note{display:none}main{padding:19px 14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.hero{padding:21px}.prices{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <div class="brand"><div class="mark">G</div><div>Genius <span style="color:var(--orange)">AI</span></div></div>
+  <nav class="nav">
+    <button class="active" data-page="home"><span>⌂</span>Accueil</button>
+    <button data-page="assistant"><span>✦</span>Assistant IA</button>
+    <button data-page="creator"><span>✎</span>Création de contenu</button>
+    <button data-page="media"><span>▣</span>Images & vidéos</button>
+    <button data-page="plans"><span>♛</span>Abonnements</button>
+  </nav>
+  <div class="side-note">Prototype V1 • Les fonctions IA et paiements nécessitent une connexion serveur.</div>
+</aside>
+<main>
+  <div class="top"><div><div class="muted">TON ESPACE DE CRÉATION</div><h2>Bienvenue sur Genius AI</h2></div><div class="pill">✦ Prototype V1</div></div>
+
+  <section id="home" class="section active">
+    <div class="hero"><h1>L'intelligence artificielle<br><span style="color:var(--orange)">à portée de tous.</span></h1><p>Écris, imagine et prépare tes contenus avec une boîte à outils conçue pour les créateurs, entrepreneurs et étudiants.</p></div>
+    <h2>Que veux-tu faire aujourd'hui ?</h2><p class="muted">Choisis un outil pour commencer.</p>
+    <div class="grid" style="margin-top:16px">
+      <div class="tool" data-go="assistant"><div class="ico">✦</div><h3>Assistant IA</h3><p>Pose une question et prépare tes idées.</p></div>
+      <div class="tool" data-go="creator"><div class="ico">✍️</div><h3>Textes & TikTok</h3><p>Prépare des publications et scripts vidéo.</p></div>
+      <div class="tool" data-go="media"><div class="ico">🎨</div><h3>Images & vidéos</h3><p>Espace prévu pour les créations visuelles IA.</p></div>
+      <div class="tool" data-go="creator"><div class="ico">🌍</div><h3>Traduction</h3><p>Prépare des traductions multilingues.</p></div>
+      <div class="tool" data-go="creator"><div class="ico">📄</div><h3>CV professionnel</h3><p>Organise ton parcours et tes compétences.</p></div>
+      <div class="tool" data-go="plans"><div class="ico">♛</div><h3>Passer à Premium</h3><p>Découvre les formules envisagées.</p></div>
+    </div>
+  </section>
+
+  <section id="assistant" class="section">
+    <h1>Assistant IA</h1><p class="muted">Écris une demande pour préparer une réponse.</p>
+    <div class="panel"><label for="question">Ta question</label><textarea id="question" placeholder="Exemple : donne-moi 5 idées de commerce avec un petit budget..."></textarea><button class="btn" onclick="demo('question','answer','Voici une démonstration de l’interface Genius AI. Pour obtenir une vraie réponse générée par IA, il faudra connecter un fournisseur IA via un serveur sécurisé.')">Envoyer</button><div id="answer" class="result">Ta réponse apparaîtra ici.</div></div>
+  </section>
+
+  <section id="creator" class="section">
+    <h1>Création de contenu</h1><p class="muted">Prépare un texte, une publication ou un script.</p>
+    <div class="panel"><label for="content">Décris le contenu souhaité</label><textarea id="content" placeholder="Exemple : un script TikTok de 30 secondes sur l'entrepreneuriat en Afrique..."></textarea><div class="row"><button class="btn" onclick="demo('content','contentResult','Démonstration : ton contenu sera généré ici après connexion à une véritable API IA. Ajoute une consigne précise : sujet, public, ton et longueur souhaitée.')">Générer un brouillon</button><button class="btn secondary" onclick="clearBox('content','contentResult')">Effacer</button></div><div id="contentResult" class="result">Ton brouillon apparaîtra ici.</div></div>
+  </section>
+
+  <section id="media" class="section">
+    <h1>Images & vidéos</h1><p class="muted">Espace de création visuelle.</p>
+    <div class="panel"><div class="ico">🖼️</div><h2>Générateur d'images IA</h2><p class="muted">L'interface est prête. Il faudra connecter un service de génération d'images et gérer les coûts par création.</p></div>
+    <div class="panel"><div class="ico">🎬</div><h2>Créateur de vidéos IA</h2><p class="muted">Le branchement vidéo sera ajouté après validation du premier assistant IA.</p></div>
+  </section>
+
+  <section id="plans" class="section">
+    <h1>Abonnements</h1><p class="muted">Tarifs de lancement envisagés — aucun paiement n'est activé dans ce prototype.</p>
+    <div class="prices">
+      <div class="price"><h2>Basic</h2><strong>3 000 FCFA</strong><div class="muted">/ mois</div><p>Pour découvrir les outils essentiels.</p><ul><li>Assistant IA avec quota limité</li><li>Génération de textes</li><li>Support standard</li></ul><button class="btn secondary" onclick="alert('Les paiements seront activés après intégration d’un prestataire.')">Bientôt disponible</button></div>
+      <div class="price" style="border-color:var(--orange)"><div class="pill" style="display:inline-block">Recommandé</div><h2>Premium</h2><strong>7 000 FCFA</strong><div class="muted">/ mois</div><p>Pour les créateurs réguliers.</p><ul><li>Quota IA supérieur</li><li>Outils de contenu avancés</li><li>Priorité de traitement selon disponibilité</li></ul><button class="btn" onclick="alert('Les paiements seront activés après intégration d’un prestataire.')">Bientôt disponible</button></div>
+    </div>
+  </section>
+  <footer>Genius AI © 2026 • Prototype de démonstration • Les réponses affichées sont fictives.</footer>
+</main>
+</div>
+<script>
+function show(page){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===page));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.page)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
+function demo(inputId,resultId,message){const v=document.getElementById(inputId).value.trim();document.getElementById(resultId).textContent=v?message:'Écris d’abord ta demande.';}
+function clearBox(inputId,resultId){document.getElementById(inputId).value='';document.getElementById(resultId).textContent='Ton brouillon apparaîtra ici.';}
+</script>
+</body>
+</html>
